@@ -8,8 +8,8 @@
   * You need to print _moving_arm_ twice
   * In case you are far from familiar with 3D printing: [Hints about 3D printing](Using Replicator)
 3. After printing
-  * You should drill the holes, so that be easier to put in the screws
-  * You can drill a little the 2 mm holes with a 3 mm drill, so that the screw head will be hide in the part
+  * You should drill the holes, to make it easier to put in the screws
+  * You can drill a little the 2 mm holes with a 3 mm drill, so that the screw head will be hidden in the part
   * Heat the AX12tobase part with a ligther and insert it in the lamp stem, use force if needed. The part must take the form of the lamp stem
 
 ###picture of the parts
