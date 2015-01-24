@@ -1,7 +1,7 @@
 ## 1. Top joint
 * Replace all original screw with 4 x 30 mm screw.
 * On the screw where there is no tube put a nut. Screw the nut to the head of the screw.
-* Place the metalic part on the screw.
+* Place the metallic part on the screw.
 * Place the tube on the screw.
 * Put the _joint3_circle_ part on the screw where there is no tube.
 
@@ -30,7 +30,7 @@
 ## 2. Middle joint
 
 * Place one 4 x 20 and one 4 x 30 screw on the trapeze metallic part. The 4 x 20 screw goes on the smaller side of the trapeze.
-* Place the tube on the screw, the tube you have drilled goes, on the same side as the smaller side of the trapeze.
+* Place the tube on the screw, the tube you have drilled goes on the same side as the smaller side of the trapeze.
 
 ![middle joint step 1](https://raw.github.com/glebris/PinokioProject/master/img/joint2_step1.JPG)
 
@@ -38,7 +38,7 @@
 
 ![middle joint step 2](https://raw.github.com/glebris/PinokioProject/master/img/joint2_step2.JPG)
 
-* Put nut in the hexagon hole of the _joint2_ax12_imprint_ part. Heat them with a lighter if needed.
+* Put nuts in the hexagon holes of the _joint2_ax12_imprint_ part. Heat them with a lighter if needed.
 
 ![middle joint step 3](https://raw.github.com/glebris/PinokioProject/master/img/joint2_step3.JPG)
 
@@ -68,7 +68,7 @@
 
 ## 3. Bottom joint
 
-* Put nuts in the hexagonal hole of the _joint1-AX12imprint_ part.
+* Put nuts in the hexagonal holes of the _joint1-AX12imprint_ part.
 
 ![bottom joint step 1](https://raw.github.com/glebris/PinokioProject/master/img/joint1_step3.JPG)
 
