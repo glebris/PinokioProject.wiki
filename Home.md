@@ -2,7 +2,7 @@
 
 Welcome to the Pinokio Project wiki!
 
-![pinokio](https://raw.github.com/Fdepraetre/PinokioProject/master/img/pinokio.JPG)
+![pinokio](https://raw.github.com/glebris/PinokioProject/master/img/pinokio.JPG)
 
 ## About the project
 
