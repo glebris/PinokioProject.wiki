@@ -4,7 +4,6 @@
 * top to middle : 65 cm
 * middle to bottom : 50 cm 
 * bottom to bowl : 50 cm 
-
 * bowl to computer and alimentation:
 
 ![alim ttl](https://raw.github.com/glebris/PinokioProject/master/img/shemalim.png)
