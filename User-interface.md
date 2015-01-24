@@ -23,7 +23,7 @@ The command line interface allows to read, move the actuator position and speed.
 ## Graphical Interface
 The graphical user interface allows to control actuators position and led colors.
 
-![gui](https://raw.github.com/Fdepraetre/PinokioProject/master/img/gui.jpg)
+![gui](https://raw.github.com/glebris/PinokioProject/master/img/gui.jpg)
 
 * "go to" button set the lamp to the position define by the cursor
 * "save to list" add the cursor value on the list
