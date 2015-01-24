@@ -6,6 +6,7 @@
 2. Print
   * Use a 3D printer to print the parts in the parts folder of the git repository
   * You need to print _moving_arm_ twice
+  * In case you are far from familiar with 3D printing: [Hints about 3D printing](Using Replicator)
 3. After printing
   * You should drill the holes, so that be easier to put in the screws
   * You can drill a little the 2 mm holes with a 3 mm drill, so that the screw head will be hide in the part
