@@ -1,7 +1,7 @@
-* pass usb cable of the webcam and led wire in the back hole of the head
-* glue the led circle inside the lamp head
-* assemble the lamp body with the base.
-* connect led wire to the board
-* connect the board to the arduino
+* pass the USB cable of the webcam and the LED wire in the back hole of the head.
+* Glue the led circle inside the lamp head.
+* Assemble the lamp body with the base.
+* Connect the LED wire to the board.
+* Connect the board to the Arduino.
 
 [back to walkthrough](Walkthrough)

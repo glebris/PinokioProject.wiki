@@ -1,5 +1,5 @@
-* cut wires one at the time
-* solder longer wire between the two part (don't forget to insert shrink tubing)
+* Cut wires one by one.
+* Solder the longer wire between the two part (do not forget to insert shrink tubing).
 
 [next prepare the board](Prepare-board)
 

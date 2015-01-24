@@ -1,7 +1,7 @@
 Two different user interfaces has been implemented. The first one is a command line interface. The second one is a graphical interface.
 
 ## Command Line Interface
-The command line interface allow to read, move the actuator position and speed.
+The command line interface allows to read, move the actuator position and speed.
 
 * "setById" or "sbi" \<actuatorId\>=\<Value\> \<actuatorId\>=\<Value\> ... 
 
@@ -21,7 +21,7 @@ The command line interface allow to read, move the actuator position and speed.
     * `read` read and display all current actuator positions
 
 ## Graphical Interface
-The graphical user interface allow to control actuators position and led colors.
+The graphical user interface allows to control actuators position and led colors.
 
 ![gui](https://raw.github.com/Fdepraetre/PinokioProject/master/img/gui.jpg)
 

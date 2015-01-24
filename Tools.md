@@ -1,10 +1,8 @@
-* 7mm key
-* sonic screwdriver
+* 7 mm wrench
+* sonic screw driver
 * drill, ideally a column drill
-* 2mm drill bit
-* 4mm drill bit
-* 12mm drill bit
-* dremel with cutting disc
+* drill bits: 2 mm, 4 mm and 12 mm
+* Dremel with cutting disc
 * protective eyewear
 * file (tool)
 * 3D printer

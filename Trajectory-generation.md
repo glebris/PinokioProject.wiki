@@ -1,28 +1,28 @@
-For the trajectory generation we have implemented a bang-bang law on acceleration.
+The trajectory is controlled with a bang-bang control on acceleration.
 
 To use the trajectory controller , you need to create the controller.
 
-And after you need to set your aim with the method **set**
+And after you need to set your aim with the method _set_
 
-When you have set the end point, you just need to call the *update** method
+When you have set the end point, you just need to call the _update_ method
 
-* __init__
-  * Parameters : 
+* \_\_init\_\_
+  * Parameters: 
     * Speed max
     * Acceleration max
     * Dimension of elements
 
 
-* __set__
+* set
   * Compute the different parameters for the trajectory
-  * Parameters : 
-    * Init point ( with dimension signified in initialisation)
-    * End point ( with dimension signified in initialisation)
-  * Return : no return
+  * Parameters:
+    * Init point (with dimension signified in initialisation)
+    * End point (with dimension signified in initialisation)
+  * Return: no return
 
-* __update__
-  * Parameters : No parameters
-  * Return     : Boolean ( True if movement is ended)
+* update
+  * Parameters: No parameters
+  * Return: Boolean (True if movement is ended)
 
 
 

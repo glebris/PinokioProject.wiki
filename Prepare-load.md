@@ -1,4 +1,4 @@
-Drill three 4mm hole near the edge of the load.
+Drill three 4mm holes near the edge of the load
 
 ![load](https://raw.github.com/Fdepraetre/PinokioProject/master/img/load_step0.JPG)
 ![load](https://raw.github.com/Fdepraetre/PinokioProject/master/img/load_step1.JPG)
