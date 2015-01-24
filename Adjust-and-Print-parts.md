@@ -15,52 +15,52 @@
 ###picture of the parts
 * bowl
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bowl_v1.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_bowl_v1.bmp)
 
 
 * bowl AX12 support
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bowl_ax12_support.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_bowl_ax12_support.bmp)
 
 
 * stem to connect AX12 of bowl to the bottom
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_ax12tobase.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_ax12tobase.bmp)
 
 
 * part to bloc the bottom joint. Place it between the two square tube
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bloc.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_bloc.bmp)
 
 
 * bottom joint
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bottom_mx28_v1.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_bottom_mx28_v1.bmp)
 
 
 * middle joint
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_middle_v1.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_middle_v1.bmp)
 
 
 * top joint
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_top_v4.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_top_v4.bmp)
 
 
 * part that go inside the head to fix the actuator
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_head_inside.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_head_inside.bmp)
 
 
 * link the actuator inside the head and the one on the top joint
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_neck_v2.1.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_neck_v2.1.bmp)
 
 
 * led circle and camera mounting ( only for the pinokio lamp 2014)
 
-![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_led_circle.bmp)
+![part](https://raw.github.com/glebris/PinokioProject/master/img/part_led_circle.bmp)
 
 
 
