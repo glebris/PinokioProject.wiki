@@ -1,4 +1,4 @@
-This list is useful to build one lamp so you have to mutiple this list if you build more than one:
+The following lists all the materials required to build a (single) lamp:
 
 * [A Seynav architect lamp](http://www.leroymerlin.fr/v3/p/produits/lampe-de-bureau-a-poser-noir-archi-e15963)
 
