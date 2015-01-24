@@ -11,10 +11,10 @@ When we started this project we were three engineering student in third year at 
 To continue the project, a new team was constitued.
 We are:
 
-- Robin Gourdel (cognitics)
-- Gaëtan Le Bris (informatics)
-- Étienne Chanaron (informatics too)
+- Robin Gourdel (robgdl) studied Cognitics
+- Gaëtan Le Bris (glebris) studied Informatic
+- Étienne Chanaron (echanaron) studied Informatics
 
-This project is a school project proposed by researchers from INRIA mnemosyne team. The point is to implement a robot with few degree of freedom to perform implementation of research work.
+This is a school project proposed by researchers from INRIA mnemosyne team. The point is to implement a robot with few degree of freedom to perform implementation of research work.
 
 [back to home](Home)
