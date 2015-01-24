@@ -29,7 +29,7 @@ This list is useful to build one lamp so you have to mutiple this list if you bu
 * hot glue
 * heat shrink tubing
 * tin
-* rolling : 10mm (width), 12mm - 32mm (diameters)
+* rolling : 10mm (width), 12mm - 32mm (diameters intern-extern)
 
 add this stuff if you want to build the pinokio lamp 2014:
 * Logitech C525 USB webcam
