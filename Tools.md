@@ -5,7 +5,7 @@
 * Dremel with cutting disc
 * protective eyewear
 * file (tool)
-* 3D printer
+* 3D printer (we used a MakerBot Replicator 2X)
 * lighter
 * solder iron
 * cutter
