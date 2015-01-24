@@ -57,7 +57,7 @@
 ![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_neck_v2.1.bmp)
 
 
-* led circle and camera mounting
+* led circle and camera mounting ( only for the pinokio lamp 2014)
 
 ![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_led_circle.bmp)
 
