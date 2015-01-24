@@ -1,4 +1,4 @@
-This list is usefull to build one lamp so you have to mutiple this list if you build more than one:
+This list is useful to build one lamp so you have to mutiple this list if you build more than one:
 
 * [A Seynav architect lamp](http://www.leroymerlin.fr/v3/p/produits/lampe-de-bureau-a-poser-noir-archi-e15963)
 
@@ -29,6 +29,7 @@ This list is usefull to build one lamp so you have to mutiple this list if you b
 * hot glue
 * heat shrink tubing
 * tin
+* rolling : 10mm (width), 12mm - 32mm (diameters)
 
 add this stuff if you want to build the pinokio lamp 2014:
 * Logitech C525 USB webcam
