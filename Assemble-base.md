@@ -3,7 +3,7 @@
 
 * We adjusted the hole in the bowl part using a drill and a hole saw. Then, using a Dremel, we could fit in the rolling.
 
-* Then, you need something to stick the internal rolling diameter with the ax12_tobase and the lamp base.
+* To finish this 'hotfix', you need something to stick the internal rolling diameter with the ax12_tobase and the lamp base.
 
 2014 lamp:
 * Put nuts in the hexagonal hole in both side of the bowl part. Heat the nut with a lighter if needed.
