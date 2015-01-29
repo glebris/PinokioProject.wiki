@@ -1,3 +1,10 @@
+*In 2015: We only got the rolling after printing the bowl part and its dimensions were 4,6cm (external diameter), 2,0cm (internal diameter), ~2,5cm (width). We chose to try to adapt it by enlarging the hole in the bowl part.
+
+*We adjusted the hole in the bowl part using a drill and a hole saw. Then, using a Dremel, we could fit in the rolling.
+
+*Then, you need something to stick the internal rolling diameter with the ax12_tobase and the lamp base.
+
+2014 version:
 * Put nuts in the hexagonal hole in both side of the bowl part. Heat the nut with a lighter if needed.
 
 ![base step 1](https://raw.github.com/glebris/PinokioProject/master/img/base_step1.JPG)
