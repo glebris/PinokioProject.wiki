@@ -1,7 +1,7 @@
 2015 lamp:
-*We only got the rolling after printing the bowl part and its dimensions were 4,6cm (external diameter), 2,0cm (internal diameter), ~2,5cm (width). We chose to try to adapt it by enlarging the hole in the bowl part.
+* We only got the rolling after printing the bowl part and its dimensions were 4,6cm (external diameter), 2,0cm (internal diameter), ~2,5cm (width). We chose to try to adapt it by enlarging the hole in the bowl part.
 
-*We adjusted the hole in the bowl part using a drill and a hole saw. Then, using a Dremel, we could fit in the rolling.
+* We adjusted the hole in the bowl part using a drill and a hole saw. Then, using a Dremel, we could fit in the rolling.
 
 *Then, you need something to stick the internal rolling diameter with the ax12_tobase and the lamp base.
 
